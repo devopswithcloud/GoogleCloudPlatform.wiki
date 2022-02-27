@@ -3,8 +3,8 @@
 ## IAM
 ## Network
 ## CLI Commands
-1. **IAM**
+1. Compute
 ```bash
-gcloud 
+gcloud compute instances create vm-prevm --preemptible --zone us-central1-a
 ```
 2. 
